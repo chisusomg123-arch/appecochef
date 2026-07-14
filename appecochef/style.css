@@ -1,0 +1,7 @@
+body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; display: flex; justify-content: center; padding: 20px; }
+.container { width: 100%; max-width: 400px; background: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+h1 { color: #2e7d32; }
+input { margin: 15px 0; width: 100%; }
+button { width: 100%; background: linear-gradient(135deg, #4CAF50, #2e7d32); color: white; padding: 15px; border: none; border-radius: 50px; cursor: pointer; font-size: 16px; transition: 0.3s; }
+button:hover { transform: scale(1.05); }
+#receta-box { margin-top: 20px; white-space: pre-wrap; color: #333; line-height: 1.6; }
